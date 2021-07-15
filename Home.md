@@ -1,4 +1,6 @@
----------------------------------------------FRANCAIS------------------------------------------------------------
+--ENGLISH
+# Calculator project
+--FRANCAIS
 # Projet Calculatrice
 ## Objectif :
 L’objectif ici est une découverte du langage C++ à travers l’implémentation d’une calculatrice. 
