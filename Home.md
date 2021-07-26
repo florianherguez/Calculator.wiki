@@ -10,8 +10,6 @@ Ici la calculatrice sera réalisée via une méthode de Théorie des langages et
 
 Avec cela nous réaliserons dans un premier temps une interface basique (interface Commande), puis par la suite nous réaliserons une interface graphique.
 
-En plus du code C++ du projet, des tests unitaires et la documentation seront réalisés afin d’apprendre à manipuler ces derniers dans ce langage. 
-
 Cette calculatrice sera découpée en 3 phases principales et aura les fonctionnalités suivantes :
 * Phase 1
   * Evaluation de la RPN (Nombre de priorité de risque)
