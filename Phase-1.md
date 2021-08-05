@@ -18,21 +18,21 @@ Maintenant que les mots du langage sont définis, nous allons déterminer dans u
 
 ## Langage Simple sans mémoire
 
-|  **S**   |     **B**      |     **A**    |            **E**              |
-|:---------|:---------------|:-------------|:------------------------------|
-| S -> B   | B -> A         | A -> E       |  E -> NUMBER                  |
-|          | B -> A PLUS A  | A -> E MUL E |  E -> MINUS E                 |
-|          | B -> A MINUS A | A -> E DIV E |  E -> LEFT_PARE B RIGHT_PARE  |
+|  **S**       |     **B**              |     **A**            |            **E**                  |
+|:-------------|:-----------------------|:---------------------|:----------------------------------|
+| S -> **B**   | B -> **A**             | A -> **E**           |  E -> NUMBER                      |
+|              | B -> **A** PLUS **A**  | A -> **E** MUL **E** |  E -> MINUS **E**                 |
+|              | B -> **A** MINUS **A** | A -> **E** DIV **E** |  E -> LEFT_PARE **B** RIGHT_PARE  |
 
 On remarque que B s’occupe des addition et soustraction et A s’occupe des multiplications et divisions, cela permet de gérer les priorités mathématiques sans parenthèse (multiplication/division à une priorité supérieure à l’addition/soustraction).
 
 ## Langage Simple ajout de la mémoire
 Nous allons étendre le langage afin de pouvoir mémorisé des calcules dans des variables ainsi que manipulé ces dernières dans d'autres calcules et affichage.
-|  **S**   |     **B**      |     **A**    |            **E**              |
-|:---------|:---------------|:-------------|:------------------------------|
-| S -> B   | B -> A         | A -> E       |  E -> NUMBER                  |
-|          | B -> A PLUS A  | A -> E MUL E |  E -> MINUS E                 |
-|          | B -> A MINUS A | A -> E DIV E |  E -> LEFT_PARE B RIGHT_PARE  |
-|          |                |              |                               |
-|          |                |              |  E -> ID                      |
-|          |                |              |  E -> ID ASSIGNED B           |
+|  **S**       |     **B**              |     **A**            |            **E**                  |
+|:-------------|:-----------------------|:---------------------|:----------------------------------|
+| S -> **B**   | B -> **A**             | A -> **E**           |  E -> NUMBER                      |
+|              | B -> **A** PLUS **A**  | A -> **E** MUL **E** |  E -> MINUS **E**                 |
+|              | B -> **A** MINUS **A** | A -> **E** DIV **E** |  E -> LEFT_PARE **B** RIGHT_PARE  |
+|              |                        |                      |                                   |
+|              |                        |                      |  E -> ID                          |
+|              |                        |                      |  E -> ID ASSIGNED **B**           |
