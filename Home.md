@@ -10,7 +10,7 @@ Ici la calculatrice sera réalisée via une méthode de Théorie des langages et
 
 Avec cela nous réaliserons dans un premier temps une interface basique (interface Commande), puis par la suite nous réaliserons une interface graphique.
 
-Cette calculatrice sera découpée en 3 phases principales et aura les fonctionnalités suivantes :
+Cette calculatrice sera découpée en 2 phases principales et aura les fonctionnalités suivantes :
 * Phase 1
   * Evaluation de la RPN (Nombre de priorité de risque)
   * Nombres réels
@@ -21,11 +21,6 @@ Cette calculatrice sera découpée en 3 phases principales et aura les fonctionn
   * Fonctions unaires
   * Fonctions n-aires
   * Fonctions à nombres variable d’arguments
-* Phases 3
-  * Fonctions curryfiées
-  * Fonctions spécialisées
-* Phase 4 (Optionnel)
-  * Interface Graphique
 
 ## Outils techniques utilisé : 
 La réalisation suivante sera faite avec le langage C++20 sur l’IDE Visual Studio 2019.
