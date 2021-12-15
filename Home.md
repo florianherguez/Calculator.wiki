@@ -1,5 +1,51 @@
 --ENGLISH
-# Calculator project
+# Calculator Project
+## Objective : 
+The objective here is a discovery of the C++ language through the implementation of a calculator. 
+Before starting the implementation of the functionalities of the different phases, it will be necessary to create and determine the structure of the project.
+
+Here the calculator will be realized via a method of Theory of languages and thus for that 3 distinct parts will be introduced, a Lexer, a Parser and a Compiler.
+
+With that we will realize at first a basic interface (Command interface), then afterwards we will realize a graphical interface.
+
+This calculator will be divided into 2 main phases and will have the following functionalities:
+* Phase 1
+  * Assessment of the RPN (Risk Priority Number)
+  * Actual Numbers
+  * Parentheses
+  * Sequence of expressions
+  * Memory
+* Phase 2
+  * Unary functions
+  * n-ary functions
+  * Functions with variable number of arguments
+
+## Technical tools used: 
+The following implementation will be done with the C++20 language on the Visual Studio 2019 IDE.
+
+## Style rule used
+Everything will be written in English whether it is the class names, variable names or the documentation.
+
+For the syntax of the different elements of the code it is presented in the following way: 
+* The class name starts with a capital letter and then follows the Camel Case rule (i.e. no space between words but each new word starts with a capital letter).
+
+Example: MyClass
+* The name of an interface follows the same rules as the classes but starts with an I.
+
+Example: IMyInterface
+* The name of an enumeration follows the same rules as classes but starts with an E.
+
+Example: EMyEnumeration
+* Variable names in lower case with '_' to separate the words.
+
+Example: my_variable
+* The name of an attribute follows the same rules as variables but starts with an m.
+
+Examples: my_attribute
+* The name of a method or a function starts with a lower case letter and then follows the Camel Case rule.
+
+Example : myMethod
+
 --FRANCAIS
 # Projet Calculatrice
 ## Objectif :
